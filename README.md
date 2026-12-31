@@ -8,6 +8,12 @@ https://miraian.emerging-future.org
 
 GitHub Pages（`main` ブランチのルート）で公開している。push すると公開が更新される。
 
+## ★2027-01-01 からの作り（先に読む）
+
+公開中の `index.html` と `a6/` は、`~/projects/apps/miratuku-ci` の `src/a6.py` → `src/publish6.py` が作る生成物。
+**`python3 tools/build_index.py` を回すと、前のデザインの頁に戻る。** 事実を直すときは miratuku-ci 側で直し、`out/publish/miraian/` をここへ写す。
+前の頁に戻すときは `git revert`（2027-01-01 のコミット1つ）。下の「作り直し」は前のデザインの手順で、地図のデータと写真の作り方は今も参考になる。
+
 ## 事実の正本
 
 ページに書く事実（住所・座標・所要時間・バス系統・ロゴの扱い）は **`docs/FACTS.md`** だけから取る。ここに無い事実を足さない。

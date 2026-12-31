@@ -135,3 +135,10 @@
 - 破綻条件: 講座の期が終わっても Event が残る → 日程更新時に一緒に直す。観測点は期の切り替え時
 - SCK: no matching rule
 - 確認していないこと: Search Console での登録・インデックス状況（西村さんのアカウントでの操作が要る）。姉妹ページ（journal/miraian・futures-studies・emerging-future.org）からこのページへのリンクは0本（2026-11-07 実測）で、追加は別サイトの変更のため確認待ち
+
+## 2027-01-01 頁のデザインを差し替え（見本6回目）
+- 西村さんの承認「差し替えて良い」。作りと検査と判断の記録は `~/projects/apps/miratuku-ci/build-record.md`
+- 採った: index.html を差し替え、a6/ を追加、sitemap の lastmod を更新。検索・共有の情報と構造化データは引き継いだ。前の頁の assets/ は残した（共有画像・ロゴ・外からの参照のため）
+- 戻し方: このコミットを revert して push
+- 破綻条件: 地図・写真・行き方が読めないという知らせが1件 → revert してから直す
+- SCK: no matching rule
